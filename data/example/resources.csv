@@ -1,0 +1,45 @@
+﻿wbs_code;resource_code;resource_description;unit;quantity;unit_price;amount
+1;2.1.1;Skilled worker;h;120;34.0;4080.0
+1;2.1.2;General worker;h;160;26.5;4240.0
+1;2.2.1.1;Concrete C25/30;m3;24;118.0;2832.0
+1;2.2.1.2;Reinforcing steel B450C;kg;2400;1.08;2592.0
+1;2.2.1.3;Formwork panels;m2;40;14.5;580.0
+1;2.4.1;Concrete pump hire;h;8;145.0;1160.0
+2;2.1.1;Skilled worker;h;260;34.0;8840.0
+2;2.1.2;General worker;h;200;26.5;5300.0
+2;2.2.1.1;Concrete C25/30;m3;22;118.0;2596.0
+2;2.2.1.2;Reinforcing steel B450C;kg;2600;1.08;2808.0
+2;2.2.1.3;Formwork panels;m2;150;14.5;2175.0
+2;2.4.2;Tower crane;h;60;38.0;2280.0
+2;2.4.1;Concrete pump hire;h;6;145.0;870.0
+3;2.1.1;Skilled worker;h;100;34.0;3400.0
+3;2.1.2;General worker;h;70;26.5;1855.0
+3;2.2.1.1;Concrete C25/30;m3;6.5;118.0;767.0
+3;2.2.1.2;Reinforcing steel B450C;kg;520;1.08;561.6
+3;2.2.3.1;Bituminous membrane 4 mm;m2;95;8.4;798.0
+3;2.2.3.2;Ventilated concrete roof tiles;m2;92;17.6;1619.2
+3;2.4.2;Tower crane;h;20;38.0;760.0
+4;2.1.1;Skilled worker;h;200;34.0;6800.0
+4;2.1.2;General worker;h;150;26.5;3975.0
+4;2.2.4.1;Common clay bricks;m3;24;190.0;4560.0
+4;2.2.4.2;Cement mortar;m3;6;95.0;570.0
+4;2.2.4.3;Concrete blocks 140 mm;m2;52;17.5;910.0
+4;2.4.3;Scaffolding hire;day;20;85.0;1700.0
+4;2.4.5;Mortar mixer;h;40;6.5;260.0
+5;2.1.1;Skilled worker;h;160;34.0;5440.0
+5;2.1.2;General worker;h;100;26.5;2650.0
+5;2.2.4.2;Cement mortar;m3;3;95.0;285.0
+5;2.2.5.1;Rigid insulation boards 80 mm;m2;38;12.8;486.4
+5;2.2.5.2;Premixed interior plaster;m2;180;9.9;1782.0
+5;2.4.5;Mortar mixer;h;30;6.5;195.0
+6;2.1.1;Skilled worker;h;96;34.0;3264.0
+6;2.1.2;General worker;h;40;26.5;1060.0
+6;2.3.1;Two-leaf window 80 x 100;no;7;410.0;2870.0
+6;2.3.2;Internal door 76 x 213;no;3;265.0;795.0
+6;2.3.3;Entrance door 80 x 210;no;1;780.0;780.0
+6;2.2.6.1;Door hardware supplied by the client;no;4;0.0;0.0
+7;2.1.3;Painter;h;120;31.0;3720.0
+7;2.1.2;General worker;h;30;26.5;795.0
+7;2.2.7.1;Interior wall paint;kg;160;4.2;672.0
+7;2.2.7.2;Primer;kg;90;3.1;279.0
+7;2.4.3;Scaffolding hire;day;12;85.0;1020.0

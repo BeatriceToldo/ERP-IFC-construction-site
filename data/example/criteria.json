@@ -1,0 +1,112 @@
+[
+ {
+  "wbs": "1",
+  "groups": [
+   {
+    "model": "STR",
+    "categories": "IfcSlab",
+    "name": "foundation raft"
+   },
+   {
+    "model": "STR",
+    "categories": "IfcBeam",
+    "name": "foundation beam"
+   }
+  ]
+ },
+ {
+  "wbs": "2",
+  "groups": [
+   {
+    "model": "STR",
+    "categories": "IfcColumn"
+   },
+   {
+    "model": "STR",
+    "categories": "IfcBeam",
+    "levels": "A_1_FFL",
+    "name": "structural beam_ST"
+   }
+  ]
+ },
+ {
+  "wbs": "3",
+  "groups": [
+   {
+    "model": "STR",
+    "categories": "IfcRoof"
+   },
+   {
+    "model": "STR",
+    "categories": "IfcSlab",
+    "name": "structural roof"
+   },
+   {
+    "model": "ARC",
+    "categories": "IfcRoof"
+   },
+   {
+    "model": "ARC",
+    "categories": "IfcSlab",
+    "name": "roof"
+   }
+  ]
+ },
+ {
+  "wbs": "4",
+  "groups": [
+   {
+    "model": "ARC",
+    "categories": "IfcWall",
+    "levels": "A_0_FFL",
+    "name": "external wall_AR"
+   },
+   {
+    "model": "ARC",
+    "categories": "IfcWall",
+    "levels": "A_0_FFL",
+    "name": "internal wall_AR"
+   }
+  ]
+ },
+ {
+  "wbs": "5",
+  "groups": [
+   {
+    "model": "ARC",
+    "categories": "IfcWall",
+    "levels": "A_0_FFL",
+    "name": "external wall lining"
+   },
+   {
+    "model": "ARC",
+    "categories": "IfcWall",
+    "levels": "A_0_FFL",
+    "name": "internal wall plaster"
+   }
+  ]
+ },
+ {
+  "wbs": "6",
+  "groups": [
+   {
+    "model": "ARC",
+    "categories": "IfcWindow"
+   },
+   {
+    "model": "ARC",
+    "categories": "IfcDoor"
+   }
+  ]
+ },
+ {
+  "wbs": "7",
+  "groups": [
+   {
+    "model": "ARC",
+    "categories": "IfcWall",
+    "levels": "A_0_FFL"
+   }
+  ]
+ }
+]

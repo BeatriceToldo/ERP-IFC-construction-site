@@ -1,0 +1,4 @@
+WBS items in the IFC files: 7 | pairs (item, resource): ERP 43, IFC 43
+missing in IFC: 0 | extra in IFC: 0 | differing by more than 0.01 EUR: 0
+largest difference per pair: 0.0000 EUR
+total ERP 94982.20 EUR | total IFC 94982.20 EUR | difference +0.00 EUR

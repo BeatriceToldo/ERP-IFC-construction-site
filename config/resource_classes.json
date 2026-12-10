@@ -1,0 +1,18 @@
+{
+ "_comment": "Classification of the ERP resources. 'prefixes': first two levels of the ERP resource code -> IfcConstructionResource subclass. 'units': unit of measurement of the ERP -> [quantity entity, attribute, name] of the BaseQuantity. To adapt the tool to another ERP, change the codes and the units here.",
+ "prefixes": {
+  "2.1": "IfcLaborResource",
+  "2.2": "IfcConstructionMaterialResource",
+  "2.3": "IfcConstructionProductResource",
+  "2.4": "IfcConstructionEquipmentResource"
+ },
+ "units": {
+  "h": ["IfcQuantityTime", "TimeValue", "Time"], "ora": ["IfcQuantityTime", "TimeValue", "Time"],
+  "day": ["IfcQuantityTime", "TimeValue", "Time"], "giorno": ["IfcQuantityTime", "TimeValue", "Time"],
+  "m3": ["IfcQuantityVolume", "VolumeValue", "Volume"], "m³": ["IfcQuantityVolume", "VolumeValue", "Volume"], "mc": ["IfcQuantityVolume", "VolumeValue", "Volume"],
+  "m2": ["IfcQuantityArea", "AreaValue", "Area"], "m²": ["IfcQuantityArea", "AreaValue", "Area"], "mq": ["IfcQuantityArea", "AreaValue", "Area"],
+  "m": ["IfcQuantityLength", "LengthValue", "Length"], "ml": ["IfcQuantityLength", "LengthValue", "Length"],
+  "kg": ["IfcQuantityWeight", "WeightValue", "Weight"], "ton": ["IfcQuantityWeight", "WeightValue", "Weight"], "t": ["IfcQuantityWeight", "WeightValue", "Weight"],
+  "no": ["IfcQuantityCount", "CountValue", "Count"], "nr": ["IfcQuantityCount", "CountValue", "Count"], "cad": ["IfcQuantityCount", "CountValue", "Count"]
+ }
+}

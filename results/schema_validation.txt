@@ -1,0 +1,2 @@
+models/with_wbs/ARC_enriched.ifc | IFC4X3_ADD2 | errors/warnings: 0
+models/with_wbs/STR_enriched.ifc | IFC4X3_ADD2 | errors/warnings: 0
